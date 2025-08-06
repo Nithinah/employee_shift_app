@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="bg-white shadow-lg p-8 rounded-xl max-w-3xl mx-auto">
+  <h2 class="text-2xl font-bold mb-6 text-indigo-700">Log Food Shift</h2>
+  <form method="POST" action="/add_shift" class="space-y-4">
+    <select name="shift" required class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-400">
+      <option value="">Select Shift</option>
+      <option value="A">Shift A (Before 10 AM)</option>
+      <option value="B">Shift B (Before 5 PM)</option>
+    </select>
+    <input name="rfid" placeholder="RFID" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+    <input name="emp_id" placeholder="Emp ID (Optional)" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+
+    <button type="submit" class="w-full py-3 bg-green-600 text-white rounded-md text-lg hover:bg-green-700 transition-all">
+      Log Shift
+    </button>
+  </form>
+</div>
+{% endblock %}
